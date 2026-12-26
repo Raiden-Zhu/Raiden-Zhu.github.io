@@ -11,6 +11,8 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Foreground the personal statement and balance the smaller portrait. */
+.hero-bio:has(strong){text-wrap:pretty}
+.hero-bio strong{color:var(--accent);font-weight:700}
 .hero-tagline{font-size:23px;font-style:italic;white-space:normal}
 @media(min-width:851px){
   .hero{grid-template-columns:minmax(0,1fr) 240px;gap:24px}
@@ -71,4 +73,51 @@
 @media(max-width:620px){
   .hero h1{font-size:36px}
   .section-heading h2{font-size:29px}
+}
+
+/* Research directions and the three links above the selected papers. */
+.area .work-note{display:block;width:fit-content;margin-top:3px;font-size:13px;font-weight:700;color:#694b77;background:#e9dced}
+.research-map{
+  --branch:#b6a6bf;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin:19px 8px 6px;
+  text-align:center;
+}
+.research-map p{
+  position:relative;
+  grid-column:1/-1;
+  margin:0;
+  padding-bottom:21px;
+  font:bold 18px/1.2 var(--serif);
+  color:#493254;
+}
+.research-map p::before,.research-map p::after{content:"";position:absolute;bottom:0}
+.research-map p::before{
+  left:calc(100% / 6);
+  right:calc(100% / 6);
+  height:8px;
+  border:1px solid var(--branch);
+  border-bottom:0;
+}
+.research-map p::after{left:50%;height:17px;width:1px;background:var(--branch)}
+.research-map a{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  padding:5px 0 8px;
+  color:#674475;
+  font:bold 15px/1.25 var(--serif);
+}
+.research-map svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.research-map a:is(:hover,:focus-visible){color:var(--accent)}
+@media(max-width:760px){
+  .research-map a span span{display:block}
+}
+@media(max-width:620px){
+  .research-map{margin:16px 0 6px}
+  .research-map p{font-size:16px}
+  .research-map a{font-size:clamp(12px,3.75vw,14px);font-weight:normal}
+  .research-map svg{height:23px}
 }

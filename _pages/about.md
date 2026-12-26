@@ -8,7 +8,7 @@ permalink: /
     <div class="hero-copy">
       <h1 id="name">Tongtian Zhu</h1>
       <p class="hero-bio">I am a Ph.D. candidate at the Computer Science Department of <a href="https://www.zju.edu.cn/english/">Zhejiang University (ZJU)</a>, advised by Professors <a href="https://person.zju.edu.cn/en/wangcan">Can Wang</a> and <a href="https://person.zju.edu.cn/en/0082004">Chun Chen</a>.</p>
-      <p class="hero-bio">My research focuses on understanding learning mechanisms.</p>
+      <p class="hero-bio">I study how data, architectures, and optimizers jointly shape learning dynamics and generalization. My current research focuses on <strong>large-scale language model pretraining</strong>, particularly the co-design of data mixtures and training architectures.</p>
       <div class="hero-links" aria-label="Contact and profiles">
         <a href="mailto:raiden@zju.edu.cn"><img src="/assets/img/home-reference/email.png" alt="" width="19" height="19">Email</a>
         <a href="https://scholar.google.com/citations?user=QvBDUsIAAAAJ&amp;hl=en"><img src="/assets/img/home-reference/scholar.png" alt="" width="19" height="19">Google Scholar</a>
@@ -22,13 +22,77 @@ permalink: /
     </figure>
   </section>
   <section class="research-areas" aria-label="Research interests">
-    <div class="area"><p class="eyebrow">Research area</p><h2>New training paradigms</h2><p>Exploring new ways to train language models (and beyond), rethinking how learning signals are generated and parameters are updated.</p></div>
-    <div class="area"><p class="eyebrow">Research area</p><h2>Decentralized learning</h2><p>Understanding learning in distributed systems, including <a href="https://arxiv.org/abs/2306.02913">training dynamics</a>, <a href="https://arxiv.org/abs/2206.12680">generalization</a>, <a href="https://openreview.net/forum?id=2TIYkqieKw">data influence</a>, and <a href="https://openreview.net/forum?id=lWGMbJRCtQ">communication allocation</a>.</p></div>
+    <div class="area"><p class="eyebrow">Research area</p><h2>New training paradigms</h2><p>Exploring new ways to train language models (and beyond), rethinking how learning signals are generated and parameters are updated. <em class="work-note">New work coming soon!</em></p></div>
+    <div class="area"><p class="eyebrow">Research area</p><h2>Decentralized learning</h2><p>Understanding learning in distributed systems, including <a href="https://arxiv.org/abs/2306.02913">training dynamics</a>, <a href="https://arxiv.org/abs/2206.12680">generalization</a>, <a href="https://openreview.net/forum?id=2TIYkqieKw">data influence</a>, and <a href="https://openreview.net/forum?id=lWGMbJRCtQ">communication scheduling</a>.</p></div>
     <div class="area"><p class="eyebrow">Research area</p><h2>Science of learning</h2><p>Studying learning mechanisms, such as <a href="https://arxiv.org/abs/2306.02913">training dynamics / implicit bias</a>, <a href="https://arxiv.org/abs/2406.09189">symmetries</a>, and <a href="https://openreview.net/forum?id=lWGMbJRCtQ">emergence of mergeability</a>.</p></div>
   </section>
   <section class="research" id="research" aria-labelledby="research-heading">
     <div class="section-heading"><div><p class="eyebrow">Publications</p><h2 id="research-heading">Selected research</h2></div><a href="/publications/">All publications →</a></div>
     <p class="research-motto">My research is my brand; papers are my products.</p>
+    <nav class="research-map" aria-labelledby="research-map-title">
+      <p id="research-map-title">Decentralized learning</p>
+      <a href="#single-merging">
+        <svg viewBox="0 0 72 26" width="72" height="26" aria-hidden="true">
+          <path d="M3 13H23M13 4V22" opacity=".55"/>
+          <path d="M3 13 13 4 23 13 13 22Z"/>
+          <g fill="#ded1e7">
+            <circle cx="3" cy="13" r="2.35"/><circle cx="13" cy="4" r="2.35"/>
+            <circle cx="23" cy="13" r="2.35"/><circle cx="13" cy="22" r="2.35"/>
+          </g>
+          <path d="M30 13H42M37.5 9.7 42 13 37.5 16.3"/>
+          <g opacity=".76">
+            <path d="M49 13 59 4 69 13 59 22Z"/>
+            <g fill="var(--paper)">
+              <circle cx="49" cy="13" r="2.35"/><circle cx="59" cy="4" r="2.35"/>
+              <circle cx="69" cy="13" r="2.35"/><circle cx="59" cy="22" r="2.35"/>
+            </g>
+          </g>
+        </svg>
+        <span>Communication <span>scheduling</span></span>
+      </a>
+      <a href="#dice">
+        <svg viewBox="0 0 80 26" width="80" height="26" aria-hidden="true">
+          <defs>
+            <marker id="influence-arrow" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto" markerUnits="userSpaceOnUse">
+              <path d="M0 0 5 2.5 0 5 1.2 2.5Z" fill="currentColor" stroke="none"/>
+            </marker>
+          </defs>
+          <rect x="2" y="10" width="17" height="6" fill="#d8c7e3" stroke="none"/>
+          <rect x="2" y="4" width="17" height="18" rx="1.2"/>
+          <path d="M2 10H19M2 16H19M8 4V22" stroke-width="1" opacity=".75"/>
+          <g marker-end="url(#influence-arrow)">
+            <path d="M19 13H30"/>
+            <path d="M35 13 51 7.5" opacity=".85"/><path d="M35 13 51 18.5" opacity=".85"/>
+            <g opacity=".58">
+              <path d="M54 6.5 73.5 3.5"/><path d="M54 6.5 73.5 12.3"/><path d="M54 19.5 73.5 22.5"/>
+            </g>
+          </g>
+          <circle cx="34.5" cy="13" r="3.5" fill="currentColor"/>
+          <g fill="#ded1e7">
+            <circle cx="54" cy="6.5" r="2.55"/><circle cx="54" cy="19.5" r="2.55"/>
+          </g>
+          <g fill="var(--paper)" opacity=".7">
+            <circle cx="76" cy="3" r="1.8"/><circle cx="76" cy="13" r="1.8"/><circle cx="76" cy="23" r="1.8"/>
+          </g>
+        </svg>
+        <span>Data <span>influence</span></span>
+      </a>
+      <a href="#dsgd-sam">
+        <svg viewBox="0 0 72 26" width="72" height="26" aria-hidden="true">
+          <g transform="translate(48 13) rotate(-13)">
+            <ellipse rx="21" ry="9.6" opacity=".4"/>
+            <ellipse rx="14.5" ry="6.5" opacity=".58"/>
+            <ellipse rx="7.5" ry="3.5" opacity=".76"/>
+          </g>
+          <path d="M4 4C15 4 21 9 26 14S37 21 48 13" stroke-width="2"/>
+          <g fill="var(--paper)">
+            <circle cx="4" cy="4" r="2.4"/><circle cx="26" cy="14" r="2.1"/>
+          </g>
+          <circle cx="48" cy="13" r="2.35" fill="currentColor"/>
+        </svg>
+        <span>Training <span>dynamics</span></span>
+      </a>
+    </nav>
     <article class="paper" id="single-merging">
       <a class="paper-visual" href="https://openreview.net/forum?id=lWGMbJRCtQ" aria-label="Read the single global merging paper"><span class="venue-badge venue-badge--split"><span class="venue-conference">ICLR 2026</span><span class="venue-honor"><strong>Oral</strong> · Top 1.2%</span></span><img src="/assets/img/publication_preview/single-merge-hd.webp" alt="Concept illustration: local training with sparse gossip followed by one final parameter average" width="1672" height="940" loading="lazy"></a>
       <div class="paper-body">
@@ -54,7 +118,7 @@ permalink: /
       <div class="paper-body">
         <p class="paper-kicker"><span class="paper-index">03</span><span>ICML 2023</span></p>
         <h3><a href="https://arxiv.org/abs/2306.02913">Decentralized SGD and Average-direction SAM are Asymptotically Equivalent</a></h3>
-        <p class="takeaway">We show that decentralized SGD and average-direction SAM are asymptotically equivalent, providing a unified understanding of their implicit regularization.</p>
+        <p class="takeaway">We prove that decentralized SGD and average-direction SAM are asymptotically equivalent, providing a unified understanding of their implicit regularization.</p>
         <p class="authors"><strong>Tongtian Zhu</strong>, Fengxiang He, Kaixuan Chen, Mingli Song, and Dacheng Tao</p>
         <div class="paper-links"><a href="https://arxiv.org/abs/2306.02913">Paper</a><a href="https://github.com/Raiden-Zhu/ICML-2023-DSGD-and-SAM">Code</a></div>
       </div>
