@@ -75,7 +75,7 @@ permalink: /
             <circle cx="76" cy="3" r="1.8"/><circle cx="76" cy="13" r="1.8"/><circle cx="76" cy="23" r="1.8"/>
           </g>
         </svg>
-        <span>Data <span>influence</span></span>
+        <span>Data influence <span>propagation</span></span>
       </a>
       <a href="#dsgd-sam">
         <svg viewBox="0 0 72 26" width="72" height="26" aria-hidden="true">
